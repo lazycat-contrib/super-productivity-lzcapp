@@ -8,5 +8,5 @@ application:
       backend: http://super-productivity:80/
 services:
   super-productivity:
-    # upstream: johannesjo/super-productivity:v20.1.0
-    image: registry.lazycat.cloud/czyt/johannesjo/super-productivity:6d893dc68cf05aaf
+    # upstream: johannesjo/super-productivity:v20.2.0
+    image: registry.lazycat.cloud/czyt/johannesjo/super-productivity:a56b5aa8e87d14ad
